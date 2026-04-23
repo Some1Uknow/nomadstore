@@ -1,0 +1,652 @@
+- main [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - link [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "Visit Gumroad on GitHub" [ref=e9] [cursor=pointer]:
+          - /url: https://github.com/antiwork/gumroad
+          - img [ref=e10]
+          - img [ref=e13]
+          - generic [ref=e15]:
+            - generic [ref=e16]: GitHub
+            - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - link "Discover" [ref=e21] [cursor=pointer]:
+            - /url: /discover
+          - link "Blog" [ref=e22] [cursor=pointer]:
+            - /url: /blog
+          - link "Pricing" [ref=e23] [cursor=pointer]:
+            - /url: /pricing
+          - link "Features" [ref=e24] [cursor=pointer]:
+            - /url: /features
+          - link "About" [ref=e25] [cursor=pointer]:
+            - /url: /about
+          - link "Careers" [ref=e26] [cursor=pointer]:
+            - /url: /careers
+        - generic [ref=e27]:
+          - link "Log in" [ref=e28] [cursor=pointer]:
+            - /url: /users/sign_in
+          - link "Start selling" [ref=e29] [cursor=pointer]:
+            - /url: /users/sign_up
+    - generic [ref=e31]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - heading "Go from 0 to $1" [level=1] [ref=e35]
+          - generic [ref=e36]: Anyone can earn their first dollar online. Just start with what you know, see what sticks, and get paid. It's that easy.
+          - generic [ref=e37]:
+            - link "Start selling" [ref=e42] [cursor=pointer]:
+              - /url: /users/sign_up
+            - generic [ref=e43]:
+              - generic [ref=e44]: Search marketplace
+              - textbox "Search marketplace" [ref=e45]:
+                - /placeholder: Search marketplace ...
+              - button "Search" [ref=e46]:
+                - img [ref=e47]
+          - paragraph [ref=e50]:
+            - text: Contribute or fork on
+            - link "GitHub" [ref=e51] [cursor=pointer]:
+              - /url: https://github.com/antiwork/gumroad
+              - img [ref=e52]
+              - text: GitHub
+        - generic:
+          - generic:
+            - img "Decorative coin 1"
+          - generic:
+            - img "Decorative coin 2"
+          - generic:
+            - img "Decorative coin 3"
+          - generic:
+            - img "Decorative Coin 4"
+          - generic:
+            - img "Decorative Coin 5"
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - paragraph [ref=e58]: Sell anything
+              - paragraph [ref=e59]: Video lessons. Monthly subscriptions. Whatever! Gumroad was created to help you experiment with all kinds of ideas and formats.
+            - img "Sell anything feature illustration" [ref=e61]
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: Make your own road
+              - paragraph [ref=e65]: Whether you need more balance, flexibility, or just a different gig, we make it easy to chart a new path.
+            - img "Make your own road feature illustration" [ref=e67]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Sell to anyone
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - img "Check" [ref=e74]
+                - paragraph [ref=e77]: Go from 0 to $1 and automated workflows.
+              - generic [ref=e78]:
+                - img "Check" [ref=e80]
+                - paragraph [ref=e83]: Let your customers pay in their own currency.
+              - generic [ref=e84]:
+                - img "Check" [ref=e86]
+                - paragraph [ref=e89]: Choose between one-time, recurring, or fixed-length payments in your currency of choice.
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - paragraph [ref=e92]: Sell anywhere
+              - paragraph [ref=e93]: Create and customize your storefront with our all-in-one platform or choose to use your personal site instead. Seamlessly connect your Gumroad account to thousands of apps in your current stack.
+            - img "Sell to anyone feature illustration" [ref=e95]
+        - generic [ref=e96]:
+          - generic [ref=e98]:
+            - img "Side project 1" [ref=e100]
+            - paragraph [ref=e102]: Instead of building a company...
+          - generic [ref=e104]:
+            - img "Side project 2" [ref=e106]
+            - paragraph [ref=e108]: ...start selling a side project!
+      - generic [ref=e109]:
+        - generic [ref=e111]: You know all those great ideas you have?
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - img "Right arrow" [ref=e117]
+              - generic [ref=e118]: The Gumroad Way
+            - generic [ref=e119]:
+              - img "Right arrow" [ref=e120]
+              - generic [ref=e121]: Start Small
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - generic [ref=e124]: Get Better Together
+              - img "Left arrow" [ref=e125]
+            - generic [ref=e126]:
+              - generic [ref=e127]: Learn Quickly
+              - img "Left arrow" [ref=e128]
+        - generic [ref=e129]:
+          - heading "We want you to try them, lots of them, and find out what works." [level=2] [ref=e130]
+          - paragraph [ref=e131]: You don't have to be a tech expert or even understand how to start a business. You just gotta take what you know and sell it.
+          - link "Find out how" [ref=e136] [cursor=pointer]:
+            - /url: /features
+      - generic [ref=e138]:
+        - heading "$2,048,839" [level=1] [ref=e139]
+        - generic [ref=e140]: The amount of income earned by Gumroad digital entrepreneurs last week.
+      - generic [ref=e141]:
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - img [ref=e145]
+            - paragraph [ref=e148]: I launched MaxPacks as an experimental side gig; but within 2 years those Procreate brushes were earning more than my 6-figure salary in CG. Leaving in favor of Gumroad enabled me to explore other aspects of my art, develop new hobbies, and finally prioritize my personal life.
+          - generic [ref=e149]:
+            - img "Max Ulichney" [ref=e152]
+            - generic [ref=e153]:
+              - heading "Max Ulichney" [level=3] [ref=e154]
+              - paragraph [ref=e155]: Sells Procreate brush packs
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - img [ref=e159]
+            - paragraph [ref=e162]: For years, I had a goal to develop 'passive' income streams, but struggled to make that a reality. Last year, I started selling informational products on Gumroad and since then have made $10k+ per month building products that I love.
+          - generic [ref=e163]:
+            - img "Steph Smith" [ref=e166]
+            - generic [ref=e167]:
+              - heading "Steph Smith" [level=3] [ref=e168]
+              - paragraph [ref=e169]: Sells content tutorials
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - img [ref=e173]
+            - paragraph [ref=e176]: "Originally, I took pre-orders for my Trend Reports on Gumroad. But I received... exactly $0. So I changed tactics: I made half of my report free, and the other half paid. Today, 99% of Trends.VC revenue is recurring in the form of annual and quarterly subscriptions."
+          - generic [ref=e177]:
+            - img "trendsvc" [ref=e180]
+            - generic [ref=e181]:
+              - heading "trendsvc" [level=3] [ref=e182]
+              - paragraph [ref=e183]: Sells business insights and expertise
+        - generic [ref=e184]:
+          - generic [ref=e185]:
+            - img [ref=e187]
+            - paragraph [ref=e190]: I love Gumroad because it can't be any simpler. I upload a file, set a price, and I can start selling on the internet. The money I make from my sales lands directly in my bank account every Friday.
+          - generic [ref=e191]:
+            - img "Daniel Vassallo" [ref=e194]
+            - generic [ref=e195]:
+              - heading "Daniel Vassallo" [level=3] [ref=e196]
+              - paragraph [ref=e197]: Sells business insights and expertise
+      - generic [ref=e198]:
+        - generic [ref=e199]:
+          - heading "Unlimited possibilities" [level=2] [ref=e200]
+          - paragraph [ref=e201]: Discover the best-selling products and creators on Gumroad
+        - list [ref=e202]:
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - img "icon"
+              - link "blender" [ref=e205] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=blender
+            - generic [ref=e206]:
+              - img "icon"
+              - link "meditation" [ref=e207] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=meditation
+            - generic [ref=e208]:
+              - img "icon"
+              - link "comic" [ref=e209] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=comic
+            - generic [ref=e210]:
+              - img "icon"
+              - link "notion template" [ref=e211] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=notion+template
+            - generic [ref=e212]:
+              - img "icon"
+              - link "textures" [ref=e213] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=textures
+            - generic [ref=e214]:
+              - img "icon"
+              - link "procreate" [ref=e215] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=procreate
+            - generic [ref=e216]:
+              - img "icon"
+              - link "3d model" [ref=e217] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=3d+model
+            - generic [ref=e218]:
+              - img "icon"
+              - link "hypnosis" [ref=e219] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=hypnosis
+            - generic [ref=e220]:
+              - img "icon"
+              - link "manga" [ref=e221] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=manga
+            - generic [ref=e222]:
+              - img "icon"
+              - link "investing" [ref=e223] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=investing
+            - generic [ref=e224]:
+              - img "icon"
+              - link "mockup" [ref=e225] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=mockup
+            - generic [ref=e226]:
+              - img "icon"
+              - link "brushes" [ref=e227] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=brushes
+            - generic [ref=e228]:
+              - img "icon"
+              - link "spark ar" [ref=e229] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=spark+ar
+            - generic [ref=e230]:
+              - img "icon"
+              - link "subliminal messages" [ref=e231] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=subliminal+messages
+            - generic [ref=e232]:
+              - img "icon"
+              - link "anime" [ref=e233] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=anime
+            - generic [ref=e234]:
+              - img "icon"
+              - link "instagram" [ref=e235] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=instagram
+            - generic [ref=e236]:
+              - img "icon"
+              - link "font" [ref=e237] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=font
+            - generic [ref=e238]:
+              - img "icon"
+              - link "blender" [ref=e239] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=blender
+            - generic [ref=e240]:
+              - img "icon"
+              - link "meditation" [ref=e241] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=meditation
+            - generic [ref=e242]:
+              - img "icon"
+              - link "comic" [ref=e243] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=comic
+            - generic [ref=e244]:
+              - img "icon"
+              - link "notion template" [ref=e245] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=notion+template
+            - generic [ref=e246]:
+              - img "icon"
+              - link "textures" [ref=e247] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=textures
+            - generic [ref=e248]:
+              - img "icon"
+              - link "procreate" [ref=e249] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=procreate
+            - generic [ref=e250]:
+              - img "icon"
+              - link "3d model" [ref=e251] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=3d+model
+            - generic [ref=e252]:
+              - img "icon"
+              - link "hypnosis" [ref=e253] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=hypnosis
+            - generic [ref=e254]:
+              - img "icon"
+              - link "manga" [ref=e255] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=manga
+            - generic [ref=e256]:
+              - img "icon"
+              - link "investing" [ref=e257] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=investing
+            - generic [ref=e258]:
+              - img "icon"
+              - link "mockup" [ref=e259] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=mockup
+            - generic [ref=e260]:
+              - img "icon"
+              - link "brushes" [ref=e261] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=brushes
+            - generic [ref=e262]:
+              - img "icon"
+              - link "spark ar" [ref=e263] [cursor=pointer]:
+                - /url: https://gumroad.com/3d?tags=spark+ar
+            - generic [ref=e264]:
+              - img "icon"
+              - link "subliminal messages" [ref=e265] [cursor=pointer]:
+                - /url: https://gumroad.com/audio?tags=subliminal+messages
+            - generic [ref=e266]:
+              - img "icon"
+              - link "anime" [ref=e267] [cursor=pointer]:
+                - /url: https://gumroad.com/comics-and-graphic-novels?tags=anime
+            - generic [ref=e268]:
+              - img "icon"
+              - link "instagram" [ref=e269] [cursor=pointer]:
+                - /url: https://gumroad.com/business-and-money?tags=instagram
+            - generic [ref=e270]:
+              - img "icon"
+              - link "font" [ref=e271] [cursor=pointer]:
+                - /url: https://gumroad.com/design?tags=font
+          - generic [ref=e272]:
+            - generic [ref=e273]:
+              - img "icon"
+              - link "art" [ref=e274] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=art
+            - generic [ref=e275]:
+              - img "icon"
+              - link "after effects" [ref=e276] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=after+effects
+            - generic [ref=e277]:
+              - img "icon"
+              - link "education" [ref=e278] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=education
+            - generic [ref=e279]:
+              - img "icon"
+              - link "fitness" [ref=e280] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=fitness
+            - generic [ref=e281]:
+              - img "icon"
+              - link "sci-fi" [ref=e282] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=sci-fi
+            - generic [ref=e283]:
+              - img "icon"
+              - link "vrchat" [ref=e284] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=vrchat
+            - generic [ref=e285]:
+              - img "icon"
+              - link "ableton" [ref=e286] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=ableton
+            - generic [ref=e287]:
+              - img "icon"
+              - link "certification exams" [ref=e288] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=certification+exams
+            - generic [ref=e289]:
+              - img "icon"
+              - link "vj loops" [ref=e290] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=vj+loops
+            - generic [ref=e291]:
+              - img "icon"
+              - link "workout program" [ref=e292] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=workout+program
+            - generic [ref=e293]:
+              - img "icon"
+              - link "poetry" [ref=e294] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=poetry
+            - generic [ref=e295]:
+              - img "icon"
+              - link "avatar" [ref=e296] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=avatar
+            - generic [ref=e297]:
+              - img "icon"
+              - link "sample pack" [ref=e298] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=sample+pack
+            - generic [ref=e299]:
+              - img "icon"
+              - link "learning" [ref=e300] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=learning
+            - generic [ref=e301]:
+              - img "icon"
+              - link "luts" [ref=e302] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=luts
+            - generic [ref=e303]:
+              - img "icon"
+              - link "yoga" [ref=e304] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=yoga
+            - generic [ref=e305]:
+              - img "icon"
+              - link "fiction" [ref=e306] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=fiction
+            - generic [ref=e307]:
+              - img "icon"
+              - link "assets" [ref=e308] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=assets
+            - generic [ref=e309]:
+              - img "icon"
+              - link "sheet music" [ref=e310] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=sheet+music
+            - generic [ref=e311]:
+              - img "icon"
+              - link "art" [ref=e312] [cursor=pointer]:
+                - /url: https://gumroad.com/drawing-and-painting?tags=art
+            - generic [ref=e313]:
+              - img "icon"
+              - link "after effects" [ref=e314] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=after+effects
+            - generic [ref=e315]:
+              - img "icon"
+              - link "education" [ref=e316] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=education
+            - generic [ref=e317]:
+              - img "icon"
+              - link "fitness" [ref=e318] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=fitness
+            - generic [ref=e319]:
+              - img "icon"
+              - link "sci-fi" [ref=e320] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=sci-fi
+            - generic [ref=e321]:
+              - img "icon"
+              - link "vrchat" [ref=e322] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=vrchat
+            - generic [ref=e323]:
+              - img "icon"
+              - link "ableton" [ref=e324] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=ableton
+            - generic [ref=e325]:
+              - img "icon"
+              - link "certification exams" [ref=e326] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=certification+exams
+            - generic [ref=e327]:
+              - img "icon"
+              - link "vj loops" [ref=e328] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=vj+loops
+            - generic [ref=e329]:
+              - img "icon"
+              - link "workout program" [ref=e330] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=workout+program
+            - generic [ref=e331]:
+              - img "icon"
+              - link "poetry" [ref=e332] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=poetry
+            - generic [ref=e333]:
+              - img "icon"
+              - link "avatar" [ref=e334] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=avatar
+            - generic [ref=e335]:
+              - img "icon"
+              - link "sample pack" [ref=e336] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=sample+pack
+            - generic [ref=e337]:
+              - img "icon"
+              - link "learning" [ref=e338] [cursor=pointer]:
+                - /url: https://gumroad.com/education?tags=learning
+            - generic [ref=e339]:
+              - img "icon"
+              - link "luts" [ref=e340] [cursor=pointer]:
+                - /url: https://gumroad.com/films?tags=luts
+            - generic [ref=e341]:
+              - img "icon"
+              - link "yoga" [ref=e342] [cursor=pointer]:
+                - /url: https://gumroad.com/fitness-and-health?tags=yoga
+            - generic [ref=e343]:
+              - img "icon"
+              - link "fiction" [ref=e344] [cursor=pointer]:
+                - /url: https://gumroad.com/fiction-books?tags=fiction
+            - generic [ref=e345]:
+              - img "icon"
+              - link "assets" [ref=e346] [cursor=pointer]:
+                - /url: https://gumroad.com/gaming?tags=assets
+            - generic [ref=e347]:
+              - img "icon"
+              - link "sheet music" [ref=e348] [cursor=pointer]:
+                - /url: https://gumroad.com/music-and-sound-design?tags=sheet+music
+          - generic [ref=e349]:
+            - generic [ref=e350]:
+              - img "icon"
+              - link "reference photos" [ref=e351] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=reference+photos
+            - generic [ref=e352]:
+              - img "icon"
+              - link "coloring page" [ref=e353] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=coloring+page
+            - generic [ref=e354]:
+              - img "icon"
+              - link "singles" [ref=e355] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=singles
+            - generic [ref=e356]:
+              - img "icon"
+              - link "programming" [ref=e357] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=programming
+            - generic [ref=e358]:
+              - img "icon"
+              - link "kdp interior" [ref=e359] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=kdp+interior
+            - generic [ref=e360]:
+              - img "icon"
+              - link "stock photos" [ref=e361] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=stock+photos
+            - generic [ref=e362]:
+              - img "icon"
+              - link "printable" [ref=e363] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=printable
+            - generic [ref=e364]:
+              - img "icon"
+              - link "jazz" [ref=e365] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=jazz
+            - generic [ref=e366]:
+              - img "icon"
+              - link "windows" [ref=e367] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=windows
+            - generic [ref=e368]:
+              - img "icon"
+              - link "ebook" [ref=e369] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=ebook
+            - generic [ref=e370]:
+              - img "icon"
+              - link "photobash" [ref=e371] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=photobash
+            - generic [ref=e372]:
+              - img "icon"
+              - link "productivity" [ref=e373] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=productivity
+            - generic [ref=e374]:
+              - img "icon"
+              - link "instrumental music" [ref=e375] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=instrumental+music
+            - generic [ref=e376]:
+              - img "icon"
+              - link "theme" [ref=e377] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=theme
+            - generic [ref=e378]:
+              - img "icon"
+              - link "low content books" [ref=e379] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=low+content+books
+            - generic [ref=e380]:
+              - img "icon"
+              - link "reference photos" [ref=e381] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=reference+photos
+            - generic [ref=e382]:
+              - img "icon"
+              - link "coloring page" [ref=e383] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=coloring+page
+            - generic [ref=e384]:
+              - img "icon"
+              - link "singles" [ref=e385] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=singles
+            - generic [ref=e386]:
+              - img "icon"
+              - link "programming" [ref=e387] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=programming
+            - generic [ref=e388]:
+              - img "icon"
+              - link "kdp interior" [ref=e389] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=kdp+interior
+            - generic [ref=e390]:
+              - img "icon"
+              - link "stock photos" [ref=e391] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=stock+photos
+            - generic [ref=e392]:
+              - img "icon"
+              - link "printable" [ref=e393] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=printable
+            - generic [ref=e394]:
+              - img "icon"
+              - link "jazz" [ref=e395] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=jazz
+            - generic [ref=e396]:
+              - img "icon"
+              - link "windows" [ref=e397] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=windows
+            - generic [ref=e398]:
+              - img "icon"
+              - link "ebook" [ref=e399] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=ebook
+            - generic [ref=e400]:
+              - img "icon"
+              - link "photobash" [ref=e401] [cursor=pointer]:
+                - /url: https://gumroad.com/photography?tags=photobash
+            - generic [ref=e402]:
+              - img "icon"
+              - link "productivity" [ref=e403] [cursor=pointer]:
+                - /url: https://gumroad.com/self-improvement?tags=productivity
+            - generic [ref=e404]:
+              - img "icon"
+              - link "instrumental music" [ref=e405] [cursor=pointer]:
+                - /url: https://gumroad.com/recorded-music?tags=instrumental+music
+            - generic [ref=e406]:
+              - img "icon"
+              - link "theme" [ref=e407] [cursor=pointer]:
+                - /url: https://gumroad.com/software-development?tags=theme
+            - generic [ref=e408]:
+              - img "icon"
+              - link "low content books" [ref=e409] [cursor=pointer]:
+                - /url: https://gumroad.com/writing-and-publishing?tags=low+content+books
+      - generic [ref=e410]:
+        - generic [ref=e411]:
+          - heading "Don't take risks. That's scary!" [level=3] [ref=e413]:
+            - text: Don't take risks.
+            - text: That's scary!
+          - generic [ref=e415]:
+            - img "Sell anywhere feature illustration" [ref=e416]
+            - paragraph [ref=e418]: Instead of selling a book...
+        - generic [ref=e419]:
+          - generic [ref=e421]:
+            - img "Sell anywhere feature illustration" [ref=e422]
+            - paragraph [ref=e424]: ...start by selling a blog post!
+          - heading "Place small bets. That's exciting!" [level=3] [ref=e426]:
+            - text: Place small bets.
+            - text: That's exciting!
+      - generic [ref=e428]:
+        - heading "Share your work. Someone out there needs it." [level=1] [ref=e429]:
+          - text: Share your work.
+          - text: Someone out there needs it.
+        - link "Start selling" [ref=e433] [cursor=pointer]:
+          - /url: /users/sign_up
+      - img "New sale illustration" [ref=e434]
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - generic [ref=e437]:
+            - generic [ref=e438]: Subscribe to get tips and tactics to grow the way you want.
+            - generic [ref=e439]:
+              - textbox "Your email address" [ref=e441]
+              - button "→" [ref=e445] [cursor=pointer]
+          - generic [ref=e446]:
+            - img "Gumroad icon" [ref=e447]
+            - generic [ref=e448]: Ⓒ Gumroad, Inc.
+        - generic [ref=e449]:
+          - generic [ref=e450]:
+            - generic [ref=e451]:
+              - link "Discover" [ref=e452] [cursor=pointer]:
+                - /url: /discover
+              - link "Blog" [ref=e453] [cursor=pointer]:
+                - /url: /blog
+              - link "Pricing" [ref=e454] [cursor=pointer]:
+                - /url: /pricing
+              - link "Features" [ref=e455] [cursor=pointer]:
+                - /url: /features
+              - link "About" [ref=e456] [cursor=pointer]:
+                - /url: /about
+              - link "Careers" [ref=e457] [cursor=pointer]:
+                - /url: /careers
+              - link "Small Bets" [ref=e458] [cursor=pointer]:
+                - /url: /small-bets
+            - generic [ref=e459]:
+              - link "Help" [ref=e460] [cursor=pointer]:
+                - /url: /help
+              - link "Board meetings" [ref=e461] [cursor=pointer]:
+                - /url: https://www.youtube.com/playlist?list=PL_DfN-mKCGNuswqERc6sIA8urYAKARc6s
+              - link "Terms of Service" [ref=e462] [cursor=pointer]:
+                - /url: /terms
+              - link "Privacy Policy" [ref=e463] [cursor=pointer]:
+                - /url: /privacy
+          - generic [ref=e464]:
+            - link [ref=e465] [cursor=pointer]:
+              - /url: https://x.com/gumroad
+              - img [ref=e466]
+            - link [ref=e468] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UC6o7H5wr2Cf4ibntYEs4Mcg
+              - img [ref=e469]
+            - link [ref=e471] [cursor=pointer]:
+              - /url: https://www.instagram.com/gumroad/
+              - img [ref=e472]
+            - link [ref=e475] [cursor=pointer]:
+              - /url: https://www.facebook.com/gumroad
+              - img [ref=e476]
+            - link [ref=e478] [cursor=pointer]:
+              - /url: http://pinterest.com/gumroad
+              - img [ref=e479]

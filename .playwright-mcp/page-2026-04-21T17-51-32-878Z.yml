@@ -1,0 +1,70 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "NS NomadStore AUDD creator commerce" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e6]: NS
+          - generic [ref=e7]:
+            - generic [ref=e8]: NomadStore
+            - generic [ref=e9]: AUDD creator commerce
+        - navigation "Main navigation" [ref=e10]:
+          - link "Dashboard" [ref=e11] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e12]
+            - text: Dashboard
+          - link "Admin" [ref=e16] [cursor=pointer]:
+            - /url: /admin
+            - img [ref=e17]
+            - text: Admin
+          - link "Demo store" [ref=e20] [cursor=pointer]:
+            - /url: /aussie-template-club
+            - img [ref=e21]
+            - text: Demo store
+          - link "Sell with AUDD" [ref=e23] [cursor=pointer]:
+            - /url: /dashboard/products/new
+            - img [ref=e24]
+            - generic [ref=e28]: Sell with AUDD
+    - main [ref=e29]:
+      - generic [ref=e31]:
+        - article [ref=e32]:
+          - generic "Melbourne Creator Kit cover" [ref=e33]:
+            - generic [ref=e34]: MC
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37]:
+                - generic [ref=e38]: Digital download
+                - heading "Melbourne Creator Kit" [level=1] [ref=e39]
+                - paragraph [ref=e40]: By Aussie Template Club
+              - generic [ref=e41]: A$9.00
+            - paragraph [ref=e43]: A compact Notion workspace for launch checklists, sponsorship outreach, paid downloads, and post-sale support.
+            - generic [ref=e44]:
+              - generic [ref=e45]:
+                - term [ref=e46]: File
+                - definition [ref=e47]: melbourne-creator-kit.txt
+              - generic [ref=e48]:
+                - term [ref=e49]: Payment
+                - definition [ref=e50]: AUDD on Solana
+              - generic [ref=e51]:
+                - term [ref=e52]: Delivery
+                - definition [ref=e53]: After confirmation
+            - link "Back to Aussie Template Club" [ref=e55] [cursor=pointer]:
+              - /url: /aussie-template-club
+        - region "AUDD checkout" [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - generic [ref=e60]: Checkout
+              - heading "Buy with AUDD" [level=2] [ref=e61]
+              - paragraph [ref=e62]: Funds settle directly to Aussie Template Club.
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: Total
+              - paragraph [ref=e65]: A$9.00
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]: Receipt email
+              - textbox "Receipt email" [ref=e70]: buyer@example.com
+            - generic [ref=e71]:
+              - generic [ref=e72]: Buyer wallet optional
+              - textbox "Buyer wallet" [ref=e74]
+            - button "Create checkout" [ref=e75] [cursor=pointer]
+  - alert [ref=e76]

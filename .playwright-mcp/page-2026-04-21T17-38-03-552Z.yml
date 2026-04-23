@@ -1,0 +1,126 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "NS NomadStore AUDD creator commerce" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e6]: NS
+          - generic [ref=e7]:
+            - generic [ref=e8]: NomadStore
+            - generic [ref=e9]: AUDD creator commerce
+        - navigation "Main navigation" [ref=e10]:
+          - link "Dashboard" [ref=e11] [cursor=pointer]:
+            - /url: /dashboard
+            - img [ref=e12]
+            - text: Dashboard
+          - link "Admin" [ref=e16] [cursor=pointer]:
+            - /url: /admin
+            - img [ref=e17]
+            - text: Admin
+          - link "Demo store" [ref=e20] [cursor=pointer]:
+            - /url: /aussie-template-club
+            - img [ref=e21]
+            - text: Demo store
+          - link "Sell with AUDD" [ref=e23] [cursor=pointer]:
+            - /url: /dashboard/products/new
+            - img [ref=e24]
+            - generic [ref=e28]: Sell with AUDD
+    - main [ref=e29]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: AUD-native creator store
+          - heading "Sell files like Gumroad. Settle like Solana." [level=1] [ref=e34]
+          - paragraph [ref=e35]: NomadStore lets Australian creators publish digital products, charge in AUDD, and deliver paid downloads after on-chain confirmation.
+          - generic [ref=e36]:
+            - link "Publish a product" [ref=e37] [cursor=pointer]:
+              - /url: /dashboard/products/new
+            - link "Browse demo store" [ref=e38] [cursor=pointer]:
+              - /url: /aussie-template-club
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - paragraph [ref=e41]: Settlement
+            - paragraph [ref=e42]: Direct AUDD
+          - generic [ref=e43]:
+            - paragraph [ref=e44]: Delivery
+            - paragraph [ref=e45]: Gated files
+          - generic [ref=e46]:
+            - paragraph [ref=e47]: Checkout
+            - paragraph [ref=e48]: Wallet + QR
+          - generic [ref=e49]:
+            - paragraph [ref=e50]: Beta fee
+            - paragraph [ref=e51]: Low by design
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]: Storefronts
+            - heading "Featured digital goods" [level=2] [ref=e57]
+          - link "Creator dashboard" [ref=e58] [cursor=pointer]:
+            - /url: /dashboard
+        - generic [ref=e59]:
+          - link "Melbourne Creator Kit cover Melbourne Creator Kit A compact Notion workspace for launch checklists, sponsorship outreach, paid downloads, and post-sale support. Aussie Template Club A$9.00" [ref=e60] [cursor=pointer]:
+            - /url: /aussie-template-club/melbourne-creator-kit
+            - generic "Melbourne Creator Kit cover" [ref=e61]:
+              - generic [ref=e62]: MC
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - heading "Melbourne Creator Kit" [level=3] [ref=e65]
+                - paragraph [ref=e66]: A compact Notion workspace for launch checklists, sponsorship outreach, paid downloads, and post-sale support.
+              - generic [ref=e67]:
+                - paragraph [ref=e68]: Aussie Template Club
+                - paragraph [ref=e69]: A$9.00
+          - link "Sydney Product Presets cover Sydney Product Presets Ten punchy product-photo grading presets for launch pages, digital goods, and social storefronts. Aussie Template Club A$14.00" [ref=e70] [cursor=pointer]:
+            - /url: /aussie-template-club/sydney-product-presets
+            - generic "Sydney Product Presets cover" [ref=e71]:
+              - generic [ref=e72]: SP
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - heading "Sydney Product Presets" [level=3] [ref=e75]
+                - paragraph [ref=e76]: Ten punchy product-photo grading presets for launch pages, digital goods, and social storefronts.
+              - generic [ref=e77]:
+                - paragraph [ref=e78]: Aussie Template Club
+                - paragraph [ref=e79]: A$14.00
+          - link "AUDD Checkout Playbook cover AUDD Checkout Playbook A plain-English guide for explaining stablecoin checkout to creator audiences without losing non-crypto buyers. Aussie Template Club A$19.00" [ref=e80] [cursor=pointer]:
+            - /url: /aussie-template-club/audd-checkout-playbook
+            - generic "AUDD Checkout Playbook cover" [ref=e81]:
+              - generic [ref=e82]: AC
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - heading "AUDD Checkout Playbook" [level=3] [ref=e85]
+                - paragraph [ref=e86]: A plain-English guide for explaining stablecoin checkout to creator audiences without losing non-crypto buyers.
+              - generic [ref=e87]:
+                - paragraph [ref=e88]: Aussie Template Club
+                - paragraph [ref=e89]: A$19.00
+          - link "Perth Launch Notes 1776779372569 cover Perth Launch Notes 1776779372569 A field-tested launch notes pack for independent creators using AUDD checkout. Aussie Template Club A$15.00" [ref=e90] [cursor=pointer]:
+            - /url: /aussie-template-club/perth-launch-notes-1776779372569
+            - generic "Perth Launch Notes 1776779372569 cover" [ref=e91]:
+              - generic [ref=e92]: PL
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - heading "Perth Launch Notes 1776779372569" [level=3] [ref=e95]
+                - paragraph [ref=e96]: A field-tested launch notes pack for independent creators using AUDD checkout.
+              - generic [ref=e97]:
+                - paragraph [ref=e98]: Aussie Template Club
+                - paragraph [ref=e99]: A$15.00
+          - link "Perth Launch Notes 1776779372570 cover Perth Launch Notes 1776779372570 A field-tested launch notes pack for independent creators using AUDD checkout. Aussie Template Club A$15.00" [ref=e100] [cursor=pointer]:
+            - /url: /aussie-template-club/perth-launch-notes-1776779372570
+            - generic "Perth Launch Notes 1776779372570 cover" [ref=e101]:
+              - generic [ref=e102]: PL
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - heading "Perth Launch Notes 1776779372570" [level=3] [ref=e105]
+                - paragraph [ref=e106]: A field-tested launch notes pack for independent creators using AUDD checkout.
+              - generic [ref=e107]:
+                - paragraph [ref=e108]: Aussie Template Club
+                - paragraph [ref=e109]: A$15.00
+          - link "Perth Launch Notes 1776779954815 cover Perth Launch Notes 1776779954815 A field-tested launch notes pack for independent creators using AUDD checkout. Aussie Template Club A$15.00" [ref=e110] [cursor=pointer]:
+            - /url: /aussie-template-club/perth-launch-notes-1776779954815
+            - generic "Perth Launch Notes 1776779954815 cover" [ref=e111]:
+              - generic [ref=e112]: PL
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - heading "Perth Launch Notes 1776779954815" [level=3] [ref=e115]
+                - paragraph [ref=e116]: A field-tested launch notes pack for independent creators using AUDD checkout.
+              - generic [ref=e117]:
+                - paragraph [ref=e118]: Aussie Template Club
+                - paragraph [ref=e119]: A$15.00
+  - alert [ref=e120]

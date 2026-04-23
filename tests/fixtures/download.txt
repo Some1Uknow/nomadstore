@@ -1,0 +1,3 @@
+NomadStore E2E fixture
+
+This file proves paid delivery is gated and downloadable.
