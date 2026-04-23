@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ReceiptText, Store, ShieldCheck, WalletCards } from "lucide-react";
+import { AuddMark } from "@/components/audd-mark";
 import { RetroLinkButton } from "@/components/retro";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -13,7 +14,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </span>
             <span>
               <span className="block text-xl font-black tracking-tight">NomadStore</span>
-              <span className="block text-xs text-[var(--muted)]">AUDD creator commerce</span>
+              <span className="mt-1 flex items-center gap-2 text-xs text-[var(--muted)]">
+                <AuddMark size="xs" />
+                <span>creator commerce</span>
+              </span>
             </span>
           </Link>
 
@@ -26,7 +30,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <ShieldCheck size={16} aria-hidden />
               Admin
             </Link>
-            <Link className="focusable site-nav-link flex min-h-10 items-center gap-2 px-3 hover:bg-[var(--paper)]" href="/aussie-template-club">
+            <Link className="focusable site-nav-link flex min-h-10 items-center gap-2 px-3 hover:bg-[var(--paper)]" href="/store">
               <ReceiptText size={16} aria-hidden />
               Demo store
             </Link>

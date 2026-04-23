@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { AppShell } from "@/components/app-shell";
+import { AuddMark } from "@/components/audd-mark";
 import { CheckoutPanel } from "@/components/checkout-panel";
 import { ProductCover } from "@/components/product-cover";
 import { RetroLinkButton } from "@/components/retro";
@@ -40,12 +41,16 @@ export default async function ProductPage({
             <div className="p-6 md:p-8">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
-                  <span className="retro-stamp text-[var(--gum)]">Digital download</span>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="retro-stamp text-[var(--gum)]">Digital download</span>
+                    <AuddMark size="sm" />
+                  </div>
                   <h1 className="product-title mt-5">{product.title}</h1>
                   <p className="mt-5 text-xl text-[var(--muted)]">By {creator.displayName}</p>
                 </div>
-                <div className="border border-[var(--ink)] bg-[var(--audd)] px-5 py-4 text-2xl font-black text-[var(--paper-soft)]">
-                  {formatAud(product.priceAudCents)}
+                <div className="price-pill">
+                  <AuddMark size="xs" className="text-[var(--paper-soft)]" />
+                  <span>{formatAud(product.priceAudCents)}</span>
                 </div>
               </div>
 

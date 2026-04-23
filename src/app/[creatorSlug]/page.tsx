@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppShell } from "@/components/app-shell";
+import { AuddMark } from "@/components/audd-mark";
 import { ProductCover } from "@/components/product-cover";
 import { RetroLinkButton } from "@/components/retro";
 import { formatAud } from "@/lib/money";
@@ -53,23 +55,28 @@ export default async function CreatorStorePage({
 
         <div className="product-grid">
           {products.map((product) => (
-            <a
+            <Link
               href={`/${creator.slug}/${product.slug}`}
               key={product.id}
               className="focusable commerce-card"
             >
               <ProductCover title={product.title} coverImageKey={product.coverImageKey} className="border-0 border-b border-[var(--ink)]" />
               <div className="p-4">
+                <div className="commerce-card-kicker">
+                  <span>Digital download</span>
+                  <AuddMark size="xs" />
+                </div>
                 <h2 className="commerce-card-title">{product.title}</h2>
                 <p className="mt-2 line-clamp-3 text-sm leading-6 text-[var(--muted)]">{product.description}</p>
                 <div className="mt-5 flex items-center justify-between gap-3 border-t border-[var(--ink)] pt-4">
-                  <span className="font-black">
-                    {formatAud(product.priceAudCents)}
+                  <span className="flex items-center gap-2 font-black">
+                    <AuddMark size="xs" />
+                    <span>{formatAud(product.priceAudCents)}</span>
                   </span>
                   <span className="text-sm font-black">View</span>
                 </div>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
 

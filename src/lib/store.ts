@@ -16,6 +16,76 @@ function demoFileKey(name: string) {
   return `demo/${name}`;
 }
 
+const demoShowcase = [
+  {
+    title: "Finance PDF Pack",
+    description:
+      "A client-ready finance PDF for monthly reporting, lender updates, and clean operator summaries.",
+    priceAudCents: 3900,
+    coverImageKey: "seed-cover-green"
+  },
+  {
+    title: "Cashflow Forecast Sheet",
+    description:
+      "A 12-month cashflow model with runway, scenario planning, GST assumptions, and margin tracking.",
+    priceAudCents: 4900,
+    coverImageKey: "seed-cover-cyan"
+  },
+  {
+    title: "Pricing Calculator Kit",
+    description:
+      "Freelancer-friendly pricing sheets for retainers, project scopes, hourly work, and margin protection.",
+    priceAudCents: 2900,
+    coverImageKey: "seed-cover-red"
+  },
+  {
+    title: "Quarterly Budget Workbook",
+    description:
+      "A board-ready budget pack with reforecast tabs, variance notes, and operating spend controls.",
+    priceAudCents: 4400,
+    coverImageKey: "seed-cover-cyan"
+  },
+  {
+    title: "Invoice Follow-up Templates",
+    description:
+      "Polished reminder emails and payment follow-up scripts for overdue invoices, renewals, and collections.",
+    priceAudCents: 1900,
+    coverImageKey: "seed-cover-green"
+  },
+  {
+    title: "Founder Metrics Snapshot",
+    description:
+      "A concise KPI download for revenue, burn, CAC, pipeline health, and weekly operating cadence.",
+    priceAudCents: 3200,
+    coverImageKey: "seed-cover-red"
+  }
+] as const;
+
+function normalizeDemoData(data: StoreData) {
+  const demoCreator = data.creators.find((creator) => creator.id === "creator-demo");
+
+  if (demoCreator) {
+    demoCreator.bio =
+      "Minimal finance templates, PDFs, calculators, and operator docs for Australian independents and small teams.";
+  }
+
+  const demoProducts = data.products
+    .filter((product) => product.creatorId === "creator-demo" && product.status === "live")
+    .sort((left, right) => left.createdAt.localeCompare(right.createdAt));
+
+  demoProducts.forEach((product, index) => {
+    const preset = demoShowcase[index % demoShowcase.length];
+    const edition = Math.floor(index / demoShowcase.length) + 1;
+
+    product.title = edition === 1 ? preset.title : `${preset.title} Vol. ${edition}`;
+    product.description = preset.description;
+    product.priceAudCents = preset.priceAudCents;
+    product.coverImageKey = preset.coverImageKey;
+  });
+
+  return data;
+}
+
 function seedData(): StoreData {
   const createdAt = now();
   const creator: Creator = {
@@ -34,16 +104,16 @@ function seedData(): StoreData {
     {
       id: "product-template-kit",
       creatorId: creator.id,
-      title: "Melbourne Creator Kit",
+      title: "Finance PDF Pack",
       slug: "melbourne-creator-kit",
       description:
-        "A compact Notion workspace for launch checklists, sponsorship outreach, paid downloads, and post-sale support.",
-      priceAudCents: 900,
-      coverImageKey: "seed-cover-red",
+        "A client-ready finance PDF for monthly reporting, lender updates, and clean operator summaries.",
+      priceAudCents: 3900,
+      coverImageKey: "seed-cover-green",
       fileKey: demoFileKey("melbourne-creator-kit.txt"),
       fileName: "melbourne-creator-kit.txt",
       fileSize: 734,
-      fileSha256: sha256("Melbourne Creator Kit"),
+      fileSha256: sha256("Finance PDF Pack"),
       status: "live",
       createdAt,
       updatedAt: createdAt
@@ -51,16 +121,16 @@ function seedData(): StoreData {
     {
       id: "product-sydney-presets",
       creatorId: creator.id,
-      title: "Sydney Product Presets",
+      title: "Cashflow Forecast Sheet",
       slug: "sydney-product-presets",
       description:
-        "Ten punchy product-photo grading presets for launch pages, digital goods, and social storefronts.",
-      priceAudCents: 1400,
-      coverImageKey: "seed-cover-green",
+        "A 12-month cashflow model with runway, scenario planning, GST assumptions, and margin tracking.",
+      priceAudCents: 4900,
+      coverImageKey: "seed-cover-cyan",
       fileKey: demoFileKey("sydney-product-presets.txt"),
       fileName: "sydney-product-presets.txt",
       fileSize: 512,
-      fileSha256: sha256("Sydney Product Presets"),
+      fileSha256: sha256("Cashflow Forecast Sheet"),
       status: "live",
       createdAt,
       updatedAt: createdAt
@@ -68,16 +138,16 @@ function seedData(): StoreData {
     {
       id: "product-audd-playbook",
       creatorId: creator.id,
-      title: "AUDD Checkout Playbook",
+      title: "Pricing Calculator Kit",
       slug: "audd-checkout-playbook",
       description:
-        "A plain-English guide for explaining stablecoin checkout to creator audiences without losing non-crypto buyers.",
-      priceAudCents: 1900,
-      coverImageKey: "seed-cover-cyan",
+        "Freelancer-friendly pricing sheets for retainers, project scopes, hourly work, and margin protection.",
+      priceAudCents: 2900,
+      coverImageKey: "seed-cover-red",
       fileKey: demoFileKey("audd-checkout-playbook.txt"),
       fileName: "audd-checkout-playbook.txt",
       fileSize: 986,
-      fileSha256: sha256("AUDD Checkout Playbook"),
+      fileSha256: sha256("Pricing Calculator Kit"),
       status: "live",
       createdAt,
       updatedAt: createdAt
@@ -151,7 +221,7 @@ async function ensureStore() {
 
 export async function readStore(): Promise<StoreData> {
   await ensureStore();
-  return JSON.parse(await fs.readFile(storePath, "utf8")) as StoreData;
+  return normalizeDemoData(JSON.parse(await fs.readFile(storePath, "utf8")) as StoreData);
 }
 
 export async function writeStore(data: StoreData) {
